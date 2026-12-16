@@ -29,14 +29,14 @@ Claudog is a blue English bulldog with half-closed eyes and zero urgency. He sit
 17 skins, free to use as your profile picture. Download them all at [claudog.dog/pfps](https://claudog.dog/pfps).
 
 <p align="center">
-  <img src="assets/pfp-classic.png" width="110" alt="Classic">
-  <img src="assets/pfp-robinhood.png" width="110" alt="Robin Hood">
-  <img src="assets/pfp-trader.png" width="110" alt="Trader">
-  <img src="assets/pfp-king.png" width="110" alt="King">
-  <img src="assets/pfp-astronaut.png" width="110" alt="Astronaut">
-  <img src="assets/pfp-samurai.png" width="110" alt="Samurai">
-  <img src="assets/pfp-wizard.png" width="110" alt="Wizard">
-  <img src="assets/pfp-shades.png" width="110" alt="Shades">
+  <img src="assets/pfp-classic.png" width="150" alt="Classic">
+  <img src="assets/pfp-robinhood.png" width="150" alt="Robin Hood">
+  <img src="assets/pfp-trader.png" width="150" alt="Trader">
+  <img src="assets/pfp-king.png" width="150" alt="King"><br>
+  <img src="assets/pfp-astronaut.png" width="150" alt="Astronaut">
+  <img src="assets/pfp-samurai.png" width="150" alt="Samurai">
+  <img src="assets/pfp-wizard.png" width="150" alt="Wizard">
+  <img src="assets/pfp-shades.png" width="150" alt="Shades">
 </p>
 
 ### 💤 Stickers
@@ -45,7 +45,7 @@ Claudog is a blue English bulldog with half-closed eyes and zero urgency. He sit
 
 <p align="center">
   <img src="assets/pose-sleep.png" width="120" alt="Asleep">
-  <img src="assets/pose-sideeye.png" width="120" alt="Side eye">
+  <img src="assets/pose-back.png" width="120" alt="Turning his back">
   <img src="assets/pose-bone.png" width="120" alt="With his bone">
   <img src="assets/pose-walk.png" width="120" alt="Walking away">
 </p>
